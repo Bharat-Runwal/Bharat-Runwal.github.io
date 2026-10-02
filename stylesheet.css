@@ -1,4 +1,56 @@
 /* latin-ext */
+
+.tagline {
+  font-size: 1.15em;
+  font-style: italic;
+  font-weight: 500;
+  color: #333;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+  letter-spacing: 0.1px;
+}
+/* Consistent spacing for experience sections */
+.experience-section {
+  margin-top: 28px;
+  margin-bottom: 28px;
+}
+
+.experience-section h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.experience-section table {
+  width: 100%;
+  border: 0;
+  border-spacing: 0;
+  border-collapse: collapse;
+}
+
+.experience-section td {
+  padding: 12px 10px;
+  vertical-align: middle;
+}
+
+/* Keep logos from creating oversized rows */
+.experience-section td img {
+  max-width: 150px;
+  height: auto;
+}
+
+/* Better spacing on smaller screens */
+@media (max-width: 600px) {
+  .experience-section {
+    margin-top: 22px;
+    margin-bottom: 22px;
+  }
+
+  .experience-section td {
+    padding: 10px 5px;
+  }
+}
+
 @font-face {
   font-family: 'Lato';
   font-style: italic;
